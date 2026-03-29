@@ -1,0 +1,9 @@
+{
+    "playlist_url": "YOUR_YOUTUBE_PLAYLIST_URL",
+    "output_dir": "transcripts",
+    "summary_dir": "summaries",
+    "whisper_model": "base",
+    "prefer_captions": true,
+    "caption_lang": "en",
+    "openai_model": "gpt-4o-mini"
+}

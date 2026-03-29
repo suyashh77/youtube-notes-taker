@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Generated data
+transcripts/
+summaries/
+processed.json
+costs.xlsx
+youtube-notes.log
+youtube-notes.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
